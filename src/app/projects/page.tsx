@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { projects } from "@/data/site";
+import { projects, withBasePath } from "@/data/site";
 import { PageIntro, ContactBand } from "@/components/SiteChrome";
 export const metadata = {
   title: "Projects",
@@ -37,7 +37,7 @@ export default function Projects() {
             >
               <div className="project-image">
                 <Image
-                  src={p.cover}
+                  src={withBasePath(p.cover)}
                   alt={`${p.title}, ${p.place}`}
                   fill
                   sizes="(max-width: 700px) 100vw, 50vw"

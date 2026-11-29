@@ -1,6 +1,7 @@
 "use client";
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
+import { withBasePath } from "@/data/site";
 export function Gallery({
   images,
   captions,
@@ -37,7 +38,7 @@ export function Gallery({
             aria-label={`Open ${captions[i]} image`}
           >
             <Image
-              src={src}
+              src={withBasePath(src)}
               alt={`${title} — ${captions[i]}`}
               fill
               sizes="(max-width: 700px) 100vw, 50vw"
@@ -91,7 +92,7 @@ export function Gallery({
             <figure>
               <div className="lightbox-image">
                 <Image
-                  src={images[active]}
+                  src={withBasePath(images[active])}
                   alt={`${title} — ${captions[active]}`}
                   fill
                   sizes="90vw"

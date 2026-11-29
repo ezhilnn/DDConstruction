@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { Header, Footer } from "@/components/SiteChrome";
-import { site } from "@/data/site";
+import { site, siteUrl } from "@/data/site";
 export const metadata: Metadata = {
-  metadataBase: new URL("https://dndconstruction.com"),
+  metadataBase: new URL(siteUrl),
   title: { default: site.name, template: `%s | ${site.short}` },
   description:
     "Thoughtful construction, design and property management across Tamil Nadu.",

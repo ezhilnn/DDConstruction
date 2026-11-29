@@ -1,3 +1,9 @@
+export const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+export const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://dndconstruction.com";
+export const withBasePath = (path: string) =>
+  `${basePath}${path.startsWith("/") ? path : `/${path}`}`;
+
 export const site = {
   name: "D&D Construction & Property Management",
   short: "D&D Construction",

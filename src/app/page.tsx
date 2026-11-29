@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { services, projects } from "@/data/site";
+import { services, projects, withBasePath } from "@/data/site";
 import { ContactBand } from "@/components/SiteChrome";
 export default function Home() {
   return (
@@ -35,7 +35,7 @@ export default function Home() {
         </div>
         <div className="hero-photo">
           <Image
-            src="/images/palm-grove-front-01.jpeg"
+            src={withBasePath("/images/palm-grove-front-01.jpeg")}
             alt="Palm Grove Residence in Coimbatore"
             fill
             priority
@@ -104,7 +104,7 @@ export default function Home() {
             >
               <div className="project-image">
                 <Image
-                  src={p.cover}
+                  src={withBasePath(p.cover)}
                   alt={`${p.title}, ${p.place}`}
                   fill
                   sizes="(max-width: 700px) 100vw, 50vw"

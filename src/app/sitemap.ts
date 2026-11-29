@@ -1,7 +1,10 @@
 import type { MetadataRoute } from "next";
+import { projects, services, siteUrl } from "@/data/site";
+
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = "https://dndconstruction.com";
-  return [
+  const pages = [
     "",
     "about",
     "services",
@@ -10,10 +13,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "contact",
     "privacy",
     "terms",
-  ].map((path) => ({
-    url: `${base}/${path}`,
+  ];
+  const urls = [
+    ...pages.map((path) => `${siteUrl}/${path}`),
+    ...services.map((service) => `${siteUrl}/services/${service.slug}`),
+    ...projects.map((project) => `${siteUrl}/projects/${project.slug}`),
+  ];
+  return urls.map((url) => ({
+    url,
     lastModified: new Date(),
     changeFrequency: "monthly",
-    priority: path === "" ? 1 : 0.7,
+    priority: url === `${siteUrl}/` ? 1 : 0.7,
   }));
 }

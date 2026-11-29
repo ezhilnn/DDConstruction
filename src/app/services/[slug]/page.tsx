@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { services, projects } from "@/data/site";
+import { services, projects, withBasePath } from "@/data/site";
 import { PageIntro, ContactBand } from "@/components/SiteChrome";
 import Image from "next/image";
 export function generateStaticParams() {
@@ -51,7 +51,7 @@ export default async function Service({
         </div>
         <div className="detail-photo">
           <Image
-            src={projects[1].cover}
+            src={withBasePath(projects[1].cover)}
             alt="Residential project example"
             fill
             sizes="50vw"

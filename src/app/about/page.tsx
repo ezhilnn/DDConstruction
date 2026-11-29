@@ -1,3 +1,4 @@
+import { withBasePath } from "@/data/site";
 import Image from "next/image";
 import { PageIntro, ContactBand } from "@/components/SiteChrome";
 export const metadata = {
@@ -22,7 +23,7 @@ export default function About() {
       <section className="about-feature">
         <div className="about-photo">
           <Image
-            src="/images/jijin-modern-home.jpeg"
+            src={withBasePath("/images/jijin-modern-home.jpeg")}
             alt="A completed D&D residential project in Chennai"
             fill
             sizes="(max-width: 750px) 100vw, 50vw"

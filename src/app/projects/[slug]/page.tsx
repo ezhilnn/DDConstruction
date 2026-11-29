@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { projects } from "@/data/site";
+import { projects, withBasePath } from "@/data/site";
 import { Gallery } from "@/components/Gallery";
 import { ContactBand } from "@/components/SiteChrome";
 export function generateStaticParams() {
@@ -39,7 +39,7 @@ export default async function Project({
         <h1>{p.title}</h1>
         <div className="detail-cover">
           <Image
-            src={p.cover}
+            src={withBasePath(p.cover)}
             alt={`${p.title} — featured view`}
             fill
             priority
@@ -88,7 +88,12 @@ export default async function Project({
         <div className="related-grid">
           {related.map((x) => (
             <Link href={`/projects/${x.slug}`} key={x.slug}>
-              <Image src={x.cover} alt={x.title} width={700} height={500} />
+              <Image
+                src={withBasePath(x.cover)}
+                alt={x.title}
+                width={700}
+                height={500}
+              />
               <h3>{x.title}</h3>
               <p>{x.place}</p>
             </Link>
