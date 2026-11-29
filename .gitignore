@@ -1,0 +1,28 @@
+# Dependencies
+/node_modules/
+/.pnp
+.pnp.*
+
+# Next.js output
+/.next/
+/out/
+
+# Production builds
+/build/
+
+# Local environment files (keep the example template)
+.env*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# TypeScript and tooling
+*.tsbuildinfo
+.next-cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
