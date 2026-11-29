@@ -122,7 +122,15 @@ export function Footer() {
         <span>Made in India</span>
         <span>
           Developed by {site.developer.name} ·{" "}
-          <a href={`mailto:${site.developer.email}`}>{site.developer.email}</a>
+          <a href={`mailto:${site.developer.email}`}>{site.developer.email}</a>{" "}
+          ·{" "}
+          <a href={site.developer.portfolio} target="_blank" rel="noreferrer">
+            Portfolio ↗
+          </a>{" "}
+          ·{" "}
+          <a href={site.developer.linkedin} target="_blank" rel="noreferrer">
+            LinkedIn ↗
+          </a>
         </span>
         <Link href="/privacy">Privacy</Link>
       </div>

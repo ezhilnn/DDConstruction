@@ -9,7 +9,12 @@ export const site = {
     { number: "9840183330", display: "+91 98401 83330" },
   ],
   gstin: "33FFKPP8261Q1ZI",
-  developer: { name: "Ezhilan", email: "ezhiln.dev.4@gmail.com" },
+  developer: {
+    name: "Ezhilan",
+    email: "ezhilan.dev.4@gmail.com",
+    portfolio: "https://ezhilan-portfolio.netlify.app/",
+    linkedin: "https://www.linkedin.com/in/ezhilan-nagarajan",
+  },
   whatsapp: "919159913330",
   areas: [
     "Chennai",
