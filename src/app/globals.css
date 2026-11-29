@@ -925,7 +925,25 @@ h2 em {
     gap: 3rem;
   }
 }
+@media (max-width: 900px) {
+  .values-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
 @media (max-width: 620px) {
+  .testimonials-heading,
+  .purpose-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+  .values-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
   html {
     scroll-padding-top: 65px;
   }
@@ -1516,6 +1534,89 @@ body {
 .service-preview-row b {
   color: var(--action-clickable);
   text-align: right;
+}
+.testimonials-section {
+  padding-top: clamp(4rem, 8vw, 7rem);
+  padding-bottom: clamp(4rem, 8vw, 7rem);
+}
+.testimonials-heading {
+  display: grid;
+  grid-template-columns: 1fr 0.65fr;
+  gap: 8vw;
+  align-items: end;
+  padding: 3.5rem 7vw 2.5rem;
+}
+.testimonials-heading h2,
+.purpose-grid h2 {
+  font: 500 clamp(2.6rem, 5vw, 4.6rem)/1 var(--font-display);
+  letter-spacing: -0.07em;
+  margin: 0;
+}
+.testimonials-heading h2 em,
+.purpose-grid h2 em {
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+.testimonials-heading > p,
+.purpose-grid article > p:last-child {
+  color: var(--text-secondary);
+  max-width: 460px;
+  margin-bottom: 0.2rem;
+}
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+.testimonial-card {
+  margin: 0;
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  background: var(--bg-canvas);
+}
+.testimonial-card > span {
+  color: var(--gold-accent);
+  display: block;
+  font:
+    4rem/0.8 Georgia,
+    serif;
+}
+.testimonial-card blockquote {
+  margin: 1.2rem 0 2rem;
+  font: 400 clamp(1rem, 1.45vw, 1.2rem)/1.7 var(--font-display);
+}
+.testimonial-card figcaption {
+  color: var(--text-secondary);
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.about-story .split {
+  padding-top: 4rem;
+}
+.purpose-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(2rem, 6vw, 6rem);
+  padding: 3.5rem 7vw 0;
+}
+.purpose-grid article {
+  border-top: 1px solid var(--line);
+  padding-top: 1.2rem;
+}
+.purpose-grid article > .eyebrow {
+  margin-bottom: 1.5rem;
+}
+.purpose-grid h2 {
+  font-size: clamp(2rem, 3.4vw, 3.3rem);
+  margin-bottom: 1.2rem;
+}
+.purpose-grid article > p:last-child {
+  line-height: 1.8;
+}
+.values-grid {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
 }
 .project-grid {
   display: grid;

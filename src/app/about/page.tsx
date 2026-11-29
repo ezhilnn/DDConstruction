@@ -18,7 +18,7 @@ export default function About() {
             to building <em>well.</em>
           </>
         }
-        sub="Built with vision. Delivered with care."
+        sub="Building beyond expectations through thoughtful planning, skilled execution, and enduring quality."
       />
       <section className="about-feature">
         <div className="about-photo">
@@ -50,41 +50,118 @@ export default function About() {
           </p>
         </div>
       </section>
+      <section className="section muted about-story">
+        <div className="section-label">
+          <span>OUR STORY</span>
+          <span>A VISION BUILT ON TRUST AND QUALITY</span>
+        </div>
+        <div className="split">
+          <h2>
+            Building trust.
+            <br />
+            Creating <em>lasting value.</em>
+          </h2>
+          <div>
+            <p className="large-copy">
+              Every great structure begins with a clear vision, thoughtful
+              planning, and a commitment to excellence.
+            </p>
+            <p>
+              D&D Construction & Property Management brings architectural
+              creativity, engineering expertise, and professional construction
+              practices together to create functional, enduring spaces. From a
+              dream residence to a commercial development or property
+              investment, we approach every project with care for the people who
+              will live, work, and grow there.
+            </p>
+            <p>
+              Our journey is shaped by the projects we undertake, the challenges
+              we work through, and the relationships we build. We remain focused
+              on understanding each client’s aspirations and delivering
+              thoughtful, reliable solutions.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section className="section about-purpose">
+        <div className="section-label">
+          <span>OUR VISION & MISSION</span>
+          <span>THE DIRECTION BEHIND OUR WORK</span>
+        </div>
+        <div className="purpose-grid">
+          <article>
+            <p className="eyebrow">OUR VISION</p>
+            <h2>
+              Creating landmarks.
+              <br />
+              Building a <em>better future.</em>
+            </h2>
+            <p>
+              To become a trusted name in construction and property development
+              by creating exceptional spaces through innovation, quality,
+              integrity, and long-term value.
+            </p>
+          </article>
+          <article>
+            <p className="eyebrow">OUR MISSION</p>
+            <h2>
+              Turning ideas into
+              <br />
+              enduring <em>structures.</em>
+            </h2>
+            <p>
+              To deliver thoughtfully designed, structurally sound, value-driven
+              construction and property solutions through quality practices,
+              efficient coordination, transparent communication, and
+              customer-focused service.
+            </p>
+          </article>
+        </div>
+      </section>
       <section className="section muted">
         <div className="section-label">
-          <span>WHAT GUIDES US</span>
-          <span>HOW WE WORK</span>
+          <span>OUR CORE VALUES</span>
+          <span>THE PRINCIPLES BEHIND EVERY PROJECT</span>
         </div>
         <div className="values-grid">
           <article>
             <b>01</b>
-            <h3>Listen closely</h3>
+            <h3>Quality</h3>
             <p>
-              Understand the people, place and practical needs behind each
-              brief.
+              Appropriate materials, sound construction practices, and attention
+              to detail.
             </p>
           </article>
           <article>
             <b>02</b>
-            <h3>Plan with clarity</h3>
+            <h3>Integrity</h3>
             <p>
-              Make decisions together and keep the next steps easy to
-              understand.
+              Honesty, transparency, and professional responsibility in every
+              interaction.
             </p>
           </article>
           <article>
             <b>03</b>
-            <h3>Build with care</h3>
+            <h3>Innovation</h3>
             <p>
-              Coordinate the work on site with attention to structure, materials
-              and finish.
+              Modern design approaches and practical solutions that improve
+              project outcomes.
             </p>
           </article>
           <article>
             <b>04</b>
-            <h3>Stay connected</h3>
+            <h3>Commitment</h3>
             <p>
-              Keep communication personal through delivery and property care.
+              Dedication, responsibility, and focus on each client’s
+              requirements.
+            </p>
+          </article>
+          <article>
+            <b>05</b>
+            <h3>Trust</h3>
+            <p>
+              Dependable service, clear communication, and consistent
+              performance build strong relationships.
             </p>
           </article>
         </div>

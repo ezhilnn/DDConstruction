@@ -33,6 +33,14 @@ export const site = {
 };
 export const services = [
   {
+    title: "Construction & Development",
+    slug: "construction-development",
+    intro:
+      "Residential and commercial construction focused on quality workmanship, coordinated execution, and long-term value.",
+    detail:
+      "From individual homes, villas, apartments, and commercial spaces to renovation, extensions, and finishing works, every stage is planned and coordinated with care—from foundations through handover.",
+  },
+  {
     title: "Architecture & Planning",
     slug: "architecture-planning",
     intro:
@@ -49,6 +57,14 @@ export const services = [
       "From site preparation and structure to finishes and handover, construction is managed as a connected process with clear stages and attention to the details that make a home work.",
   },
   {
+    title: "Structural Design & Engineering",
+    slug: "structural-engineering",
+    intro:
+      "Structural engineering solutions planned around safety, stability, site conditions, and the intended use of each building.",
+    detail:
+      "Structural support can include analysis and design coordination, RCC design, foundations, beams, columns, slabs, structural drawings, and engineering coordination based on project requirements and applicable standards.",
+  },
+  {
     title: "Interior Design",
     slug: "interior-design",
     intro: "Material, light and function considered as part of the whole home.",
@@ -61,6 +77,22 @@ export const services = [
     intro: "Ongoing care and practical support for your property.",
     detail:
       "Property management helps owners coordinate upkeep and day-to-day property needs. Discuss the property and support you need with the team.",
+  },
+  {
+    title: "Real Estate & Property Consultancy",
+    slug: "real-estate-consultancy",
+    intro:
+      "Practical guidance for property development, site feasibility, and real estate decisions.",
+    detail:
+      "We help clients clarify development objectives and explore property-related opportunities through project feasibility support, development planning, and real estate project coordination.",
+  },
+  {
+    title: "Approvals & Documentation Support",
+    slug: "approvals-documentation",
+    intro:
+      "Guidance and coordination for project documentation and approval requirements.",
+    detail:
+      "Support may include building plan documentation, planning-related documents, and coordination with relevant professionals and authorities. Approvals and permissions remain subject to applicable regulations and the concerned authorities.",
   },
 ];
 export const projects = [

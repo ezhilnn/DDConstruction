@@ -7,28 +7,30 @@ export default function Home() {
     <main id="main">
       <section className="home-hero">
         <div className="hero-copy">
-          <p className="eyebrow">BUILT WITH INTENTION · TAMIL NADU</p>
+          <p className="eyebrow">ARCHITECTURE · CONSTRUCTION · PROPERTY CARE</p>
           <h1 className="home-title">
             <span className="title-line">
-              <span>A considered</span>
+              <span>Building your</span>
             </span>
             <span className="title-line">
               <span>
-                way to <em>build.</em>
+                vision. <em>Creating value.</em>
               </span>
             </span>
           </h1>
           <p className="hero-lead">
-            From the first conversation to the finishing details, we bring
-            design thinking and on-site know-how together to make spaces that
-            feel like yours.
+            From architectural concepts to completed structures, D&D
+            Construction & Property Management delivers thoughtful design,
+            quality construction, and dependable property solutions. We
+            transform your ideas into spaces that reflect your vision, serve
+            your needs, and stand the test of time.
           </p>
           <div className="actions">
             <Link className="button button-dark" href="/contact">
-              Plan your project ↗
+              Get a free consultation ↗
             </Link>
             <Link className="text-link" href="/projects">
-              Explore our work ↓
+              Explore our projects ↓
             </Link>
           </div>
           <span className="hero-index">RESIDENTIAL · DESIGN · BUILD</span>
@@ -118,6 +120,38 @@ export default function Home() {
                 <span>{p.type}</span>
               </div>
             </Link>
+          ))}
+        </div>
+      </section>
+      <section className="section testimonials-section">
+        <div className="section-label">
+          <span>04 / CLIENT EXPERIENCES</span>
+          <span>TRUSTED THROUGH EVERY STAGE</span>
+        </div>
+        <div className="testimonials-heading">
+          <h2>
+            Trusted by our
+            <br />
+            <em>clients.</em>
+          </h2>
+          <p>
+            We value the trust placed in us and work to make every building
+            experience professional, thoughtful, and centered on the people who
+            will call it theirs.
+          </p>
+        </div>
+        <div className="testimonials-grid">
+          {[
+            "Building our dream home was one of the biggest decisions of our lives. D&D Construction understood our vision and turned it into reality with great care and attention. We are truly happy with the quality of construction and the way our home has been brought to life.",
+            "We wanted a building that was not only visually impressive but also practical and built to last. D&D Construction provided the right guidance throughout the project. Their professional approach and commitment to our requirements made the entire experience reassuring.",
+            "Choosing D&D Construction for our building project was a good decision. Their team coordinated the work professionally and kept our requirements at the center of the project. The finished building reflects the quality and attention we were looking for.",
+            "From the initial planning to the final stages of construction, the team at D&D was supportive and approachable. We appreciated their attention to detail and the effort they put into making our home exactly what we had envisioned. We are proud to call this building our home.",
+          ].map((quote, index) => (
+            <figure className="testimonial-card" key={quote}>
+              <span aria-hidden="true">“</span>
+              <blockquote>{quote}</blockquote>
+              <figcaption>Client feedback · 0{index + 1}</figcaption>
+            </figure>
           ))}
         </div>
       </section>

@@ -9,6 +9,8 @@ type Enquiry = {
   email: string;
   service: string;
   location: string;
+  builtUpArea: string;
+  budget: string;
   message: string;
 };
 const initial: Enquiry = {
@@ -17,6 +19,8 @@ const initial: Enquiry = {
   email: "",
   service: "",
   location: "",
+  builtUpArea: "",
+  budget: "",
   message: "",
 };
 
@@ -33,6 +37,10 @@ export default function ContactForm() {
       `Email: ${form.get("email")}`,
       `Service: ${form.get("service")}`,
       form.get("location") ? `Project location: ${form.get("location")}` : "",
+      form.get("builtUpArea")
+        ? `Approximate built-up area: ${form.get("builtUpArea")}`
+        : "",
+      form.get("budget") ? `Project budget: ${form.get("budget")}` : "",
       form.get("message") ? `Project details: ${form.get("message")}` : "",
     ].filter(Boolean);
     window.location.assign(waLink(lines.join("\n")));
@@ -89,12 +97,33 @@ export default function ContactForm() {
           <option value="" disabled>
             Select a service
           </option>
+          <option>Construction & Development</option>
           <option>Architecture & Planning</option>
-          <option>Construction</option>
+          <option>Structural Design & Engineering</option>
           <option>Interior Design</option>
           <option>Property Management</option>
+          <option>Real Estate & Property Consultancy</option>
+          <option>Approvals & Documentation Support</option>
           <option>Other</option>
         </select>
+      </label>
+      <label>
+        Approximate built-up area <span>(optional)</span>
+        <input
+          name="builtUpArea"
+          placeholder="For example, 2,000 sq. ft."
+          value={values.builtUpArea}
+          onChange={(event) => update("builtUpArea", event.target.value)}
+        />
+      </label>
+      <label>
+        Project budget <span>(optional)</span>
+        <input
+          name="budget"
+          placeholder="Your approximate budget"
+          value={values.budget}
+          onChange={(event) => update("budget", event.target.value)}
+        />
       </label>
       <label>
         Project location
